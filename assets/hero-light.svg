@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240" fill="none" role="img" aria-label="Payas Jangid — BIT Mesra CSE '28, Mobile and Web Systems, Competitive Programmer">
+  <defs>
+    <linearGradient id="accentLineLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969DA" />
+      <stop offset="55%" stop-color="#8250DF" />
+      <stop offset="100%" stop-color="#0969DA" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="glowLeftLight" cx="14%" cy="18%" r="52%">
+      <stop offset="0%" stop-color="#0969DA" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0969DA" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowRightLight" cx="88%" cy="84%" r="48%">
+      <stop offset="0%" stop-color="#8250DF" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#8250DF" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dotGridLight" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#D0D7DE" opacity="0.65" />
+    </pattern>
+    <clipPath id="cardClipLight">
+      <rect x="1" y="1" width="858" height="238" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClipLight)">
+    <rect x="1" y="1" width="858" height="238" rx="14" fill="#FFFFFF" />
+    <rect x="1" y="1" width="858" height="238" fill="url(#dotGridLight)" />
+    <rect x="1" y="1" width="858" height="238" fill="url(#glowLeftLight)" />
+    <rect x="1" y="1" width="858" height="238" fill="url(#glowRightLight)" />
+  </g>
+  <rect x="1" y="1" width="858" height="238" rx="14" stroke="#D0D7DE" stroke-width="1.2" />
+
+  <!-- Status Pill -->
+  <rect x="38" y="34" width="298" height="26" rx="13" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+  <circle cx="54" cy="47" r="4" fill="#1A7F37">
+    <animate attributeName="opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="54" cy="47" r="4" stroke="#1A7F37" stroke-width="1.2" opacity="0.5">
+    <animate attributeName="r" values="4;8;4" dur="2.2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.6;0;0.6" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <text x="68" y="51" fill="#1F2328" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.6">BIT MESRA CSE '28  •  OPEN TO COLLAB</text>
+
+  <!-- Name & Subtitle -->
+  <text x="38" y="106" fill="#1F2328" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.6">Payas Jangid</text>
+  <text x="38" y="135" fill="#57606A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">Mobile &amp; Web Systems  <tspan fill="#0969DA">•</tspan>  Competitive Programmer</text>
+
+  <!-- Accent Divider -->
+  <rect x="38" y="153" width="380" height="2" rx="1" fill="url(#accentLineLight)" />
+
+  <!-- Micro Stack Pills -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">
+    <rect x="38" y="174" width="90" height="27" rx="7" fill="#F6F8FA" stroke="#D0D7DE" />
+    <text x="83" y="191.5" fill="#0969DA" text-anchor="middle">TypeScript</text>
+
+    <rect x="136" y="174" width="106" height="27" rx="7" fill="#F6F8FA" stroke="#D0D7DE" />
+    <text x="189" y="191.5" fill="#0550AE" text-anchor="middle">React Native</text>
+
+    <rect x="250" y="174" width="108" height="27" rx="7" fill="#F6F8FA" stroke="#D0D7DE" />
+    <text x="304" y="191.5" fill="#1A7F37" text-anchor="middle">Node &amp; Redis</text>
+
+    <rect x="366" y="174" width="90" height="27" rx="7" fill="#F6F8FA" stroke="#D0D7DE" />
+    <text x="411" y="191.5" fill="#8250DF" text-anchor="middle">C++ &amp; DSA</text>
+  </g>
+
+  <!-- Terminal Identity Card -->
+  <rect x="506" y="34" width="318" height="172" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.1" />
+  <line x1="506" y1="62" x2="824" y2="62" stroke="#D0D7DE" stroke-width="1" />
+  <circle cx="524" cy="48" r="4.2" fill="#FF5F56" />
+  <circle cx="538" cy="48" r="4.2" fill="#FFBD2E" />
+  <circle cx="552" cy="48" r="4.2" fill="#27C93F" />
+  <text x="808" y="52" fill="#57606A" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5">~/payas-jangid</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace" font-size="12">
+    <text x="524" y="88" fill="#0969DA">role</text>
+    <text x="572" y="88" fill="#8C959F">:</text>
+    <text x="586" y="88" fill="#1F2328">Full-Stack &amp; Mobile</text>
+
+    <text x="524" y="112" fill="#0969DA">stack</text>
+    <text x="572" y="112" fill="#8C959F">:</text>
+    <text x="586" y="112" fill="#1F2328">TS · Expo · Express · Prisma</text>
+
+    <text x="524" y="136" fill="#0969DA">infra</text>
+    <text x="572" y="136" fill="#8C959F">:</text>
+    <text x="586" y="136" fill="#1F2328">Postgres · Redis · Docker</text>
+
+    <text x="524" y="160" fill="#0969DA">arena</text>
+    <text x="572" y="160" fill="#8C959F">:</text>
+    <text x="586" y="160" fill="#1F2328">Codeforces · LeetCode</text>
+
+    <text x="524" y="184" fill="#0969DA">state</text>
+    <text x="572" y="184" fill="#8C959F">:</text>
+    <circle cx="591" cy="180" r="3.5" fill="#1A7F37" />
+    <text x="601" y="184" fill="#1A7F37">Building &amp; shipping</text>
+  </g>
+</svg>
