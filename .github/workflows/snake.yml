@@ -1,8 +1,8 @@
-name: Generate Contribution Snake
+name: Update Profile Stats & Snake
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -28,7 +28,49 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Push Snake SVGs to output branch
+      - name: Seed existing stats SVGs as fallback
+        shell: bash
+        run: |
+          mkdir -p dist
+          if git fetch --depth=1 origin output:refs/remotes/origin/output 2>/dev/null; then
+            for f in stats-dark.svg stats-light.svg top-langs-dark.svg top-langs-light.svg streak-dark.svg streak-light.svg; do
+              git show "origin/output:$f" > "dist/$f" 2>/dev/null || rm -f "dist/$f"
+            done
+          fi
+
+      - name: Fetch fresh GitHub Stats, Top Languages, and Streak SVGs
+        shell: bash
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          CACHE_BUST: ${{ github.run_id }}_${{ github.run_attempt }}
+        run: |
+          fetch_svg() {
+            local out="dist/$1"
+            local url="$2"
+            local tmp
+            tmp="$(mktemp)"
+            if curl -fsSL --retry 3 --retry-delay 2 "$url" -o "$tmp" \
+               && grep -q "<svg" "$tmp" \
+               && ! grep -qiE "Something went wrong|Rate limit|exceeded|Application error|503 Service" "$tmp" \
+               && [ "$(wc -c < "$tmp")" -gt 500 ]; then
+              mv "$tmp" "$out"
+              echo "Updated $1"
+            else
+              rm -f "$tmp"
+              echo "Warning: skipped updating $1 (kept fallback if present)"
+            fi
+          }
+
+          fetch_svg "stats-dark.svg" "https://github-stats-extended.vercel.app/api?username=${GH_USER}&show_icons=true&include_all_commits=true&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&ring_color=58a6ff&t=${CACHE_BUST}"
+          fetch_svg "stats-light.svg" "https://github-stats-extended.vercel.app/api?username=${GH_USER}&show_icons=true&include_all_commits=true&bg_color=ffffff&border_color=d0d7de&title_color=0969da&text_color=1f2328&icon_color=0969da&ring_color=0969da&t=${CACHE_BUST}"
+
+          fetch_svg "top-langs-dark.svg" "https://github-stats-extended.vercel.app/api/top-langs/?username=${GH_USER}&layout=compact&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&t=${CACHE_BUST}"
+          fetch_svg "top-langs-light.svg" "https://github-stats-extended.vercel.app/api/top-langs/?username=${GH_USER}&layout=compact&bg_color=ffffff&border_color=d0d7de&title_color=0969da&text_color=1f2328&t=${CACHE_BUST}"
+
+          fetch_svg "streak-dark.svg" "https://streak-stats.demolab.com/?user=${GH_USER}&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=f0f6fc&sideNums=58a6ff&currStreakLabel=f0f6fc&sideLabels=c9d1d9&dates=8b949e&t=${CACHE_BUST}"
+          fetch_svg "streak-light.svg" "https://streak-stats.demolab.com/?user=${GH_USER}&background=ffffff&border=d0d7de&stroke=d0d7de&ring=0969da&fire=0969da&currStreakNum=1f2328&sideNums=0969da&currStreakLabel=1f2328&sideLabels=424a53&dates=656d76&t=${CACHE_BUST}"
+
+      - name: Push generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

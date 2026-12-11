@@ -86,23 +86,23 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=payas-jangid&show_icons=true&include_all_commits=true&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&ring_color=58a6ff" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=payas-jangid&show_icons=true&include_all_commits=true&bg_color=ffffff&border_color=d0d7de&title_color=0969da&text_color=1f2328&icon_color=0969da&ring_color=0969da" />
-    <img src="https://github-stats-extended.vercel.app/api?username=payas-jangid&show_icons=true&include_all_commits=true&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&ring_color=58a6ff" alt="Payas Jangid GitHub Stats" height="175" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/payas-jangid/payas-jangid/output/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/payas-jangid/payas-jangid/output/stats-light.svg" />
+    <img src="https://raw.githubusercontent.com/payas-jangid/payas-jangid/output/stats-dark.svg" alt="Payas Jangid GitHub Stats" height="175" />
   </picture>
   &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=payas-jangid&layout=compact&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=payas-jangid&layout=compact&bg_color=ffffff&border_color=d0d7de&title_color=0969da&text_color=1f2328" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=payas-jangid&layout=compact&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9" alt="Payas Jangid Top Languages" height="175" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/payas-jangid/payas-jangid/output/top-langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/payas-jangid/payas-jangid/output/top-langs-light.svg" />
+    <img src="https://raw.githubusercontent.com/payas-jangid/payas-jangid/output/top-langs-dark.svg" alt="Payas Jangid Top Languages" height="175" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=payas-jangid&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=f0f6fc&sideNums=58a6ff&currStreakLabel=f0f6fc&sideLabels=c9d1d9&dates=8b949e" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=payas-jangid&background=ffffff&border=d0d7de&stroke=d0d7de&ring=0969da&fire=0969da&currStreakNum=1f2328&sideNums=0969da&currStreakLabel=1f2328&sideLabels=424a53&dates=656d76" />
-    <img src="https://streak-stats.demolab.com/?user=payas-jangid&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=f0f6fc&sideNums=58a6ff&currStreakLabel=f0f6fc&sideLabels=c9d1d9&dates=8b949e" alt="Payas Jangid GitHub Streak" height="175" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/payas-jangid/payas-jangid/output/streak-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/payas-jangid/payas-jangid/output/streak-light.svg" />
+    <img src="https://raw.githubusercontent.com/payas-jangid/payas-jangid/output/streak-dark.svg" alt="Payas Jangid GitHub Streak" height="175" />
   </picture>
 </p>
 
