@@ -1,0 +1,66 @@
+name: Update GitHub Stats
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Seed existing dark stats SVGs as fallback
+        shell: bash
+        run: |
+          mkdir -p dist
+          if git fetch --depth=1 origin output:refs/remotes/origin/output 2>/dev/null; then
+            for f in stats-dark.svg top-langs-dark.svg streak-dark.svg; do
+              git show "origin/output:$f" > "dist/$f" 2>/dev/null || rm -f "dist/$f"
+            done
+          fi
+
+      - name: Fetch fresh GitHub Stats, Top Languages, and Streak SVGs
+        shell: bash
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          CACHE_BUST: ${{ github.run_id }}_${{ github.run_attempt }}
+        run: |
+          fetch_svg() {
+            local out="dist/$1"
+            local url="$2"
+            local tmp
+            tmp="$(mktemp)"
+            if curl -fsSL --retry 3 --retry-delay 2 "$url" -o "$tmp" \
+               && grep -q "<svg" "$tmp" \
+               && ! grep -qiE "Something went wrong|Rate limit|exceeded|Application error|503 Service" "$tmp" \
+               && [ "$(wc -c < "$tmp")" -gt 500 ]; then
+              mv "$tmp" "$out"
+              echo "Updated $1"
+            else
+              rm -f "$tmp"
+              echo "Warning: skipped updating $1 (kept fallback if present)"
+            fi
+          }
+
+          fetch_svg "stats-dark.svg" "https://github-stats-extended.vercel.app/api?username=${GH_USER}&show_icons=true&include_all_commits=true&bg_color=0b0f19&border_color=1e293b&title_color=38bdf8&text_color=cbd5e1&icon_color=818cf8&ring_color=38bdf8&t=${CACHE_BUST}"
+          fetch_svg "top-langs-dark.svg" "https://github-stats-extended.vercel.app/api/top-langs/?username=${GH_USER}&layout=compact&bg_color=0b0f19&border_color=1e293b&title_color=38bdf8&text_color=cbd5e1&t=${CACHE_BUST}"
+          fetch_svg "streak-dark.svg" "https://streak-stats.demolab.com/?user=${GH_USER}&background=0b0f19&border=1e293b&stroke=1e293b&ring=38bdf8&fire=38bdf8&currStreakNum=f8fafc&sideNums=38bdf8&currStreakLabel=f8fafc&sideLabels=cbd5e1&dates=94a3b8&t=${CACHE_BUST}"
+
+      - name: Push generated SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="60" viewBox="0 0 860 60" fill="none" role="img" aria-label="Payas Jangid — SWE Intern at Digit Micro India, BIT Mesra CSE '28">
+  <defs>
+    <linearGradient id="footerSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.75" />
+      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="10" width="860" height="1.5" fill="url(#footerSheen)" />
+  <text x="430" y="39" fill="#94A3B8" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" letter-spacing="0.35">
+    <tspan fill="#F1F5F9" font-weight="600">Payas Jangid</tspan>  •  SWE Intern @ Digit Micro India  •  BIT Mesra CSE '28
+  </text>
+</svg>
