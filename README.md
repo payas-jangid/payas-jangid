@@ -18,13 +18,17 @@
   <a href="mailto:jangidpayas@gmail.com">Email</a>
 </p>
 
-B.Tech CSE at **BIT Mesra** (`2024–2028`, CGPA `8.17`). Building multi-tenant backends, real-time systems, and search/ranking pipelines. Off the clock: **Transformers** fan and gamer. *"More than meets the eye."*
+B.Tech CSE at **BIT Mesra** (`2024–2028`). Building multi-tenant backends, real-time systems, and search/ranking pipelines.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img src="./assets/divider-dark.svg" alt="" width="860" />
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/battle-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/battle-light.svg" />
+    <img src="./assets/battle-dark.svg" alt="Animated mecha battle scene" width="860" />
+  </picture>
+</div>
+
+<br />
 
 #### `// ACTIVE MISSION`
 
@@ -40,7 +44,7 @@ B.Tech CSE at **BIT Mesra** (`2024–2028`, CGPA `8.17`). Building multi-tenant 
 
 **[Spoiled](https://github.com/payas-jangid/Spoiled)** — [`live ↗`](https://spoiled-lake.vercel.app/)  
 `Python` · `FastAPI` · `PostgreSQL (pgvector)` · `Redis` · `React` · `TypeScript` · `WebSockets` · `Docker`  
-Spoiler-safe companion for shows, movies, and books that locks vector + keyword search in SQL so future plot points never leak. Async Redis ingestion (SHA-256 dedup), cached SSE answers with episode citations, Redis Pub/Sub watch rooms, timeline character graph, and gated trivia.  
+Spoiler-safe companion for shows, movies, and books that locks vector and keyword search in SQL so future plot points never leak. Async Redis ingestion (SHA-256 dedup), cached SSE answers with episode citations, Redis Pub/Sub watch rooms, timeline character graph, and gated trivia.  
 `0% leakage` · `96.9% Recall@5` *(50 evals)* · `678 req/s cached` · `22.9ms median` *(k6)* · Vercel / Render / Neon
 
 **[lookOut](https://github.com/payas-jangid/lookOut)** — [`live ↗`](https://lookout-six-pi.vercel.app/)  
@@ -50,11 +54,23 @@ Feed tracker unifying Reddit (`.rss`), Hacker News, and GitHub (`.atom`) via Bul
 
 #### `// LOADOUT`
 
-| Slot | Spec |
-| :--- | :--- |
-| **Languages** | `C++` · `Java` · `Python` · `JavaScript` · `TypeScript` · `SQL` · `Bash` |
-| **Frameworks** | `React` · `FastAPI` · `Node.js` · `Express.js` · `SQLAlchemy` · `Alembic` · `Zustand` |
-| **Infra & Data** | `PostgreSQL (pgvector)` · `Redis` · `BullMQ` · `Prisma` · `WebSockets` · `Docker` · `Nginx` · `GitHub Actions` · `k6` · `Git` |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp,java,py,ts,js,bash,react,fastapi,nodejs,express,postgres,redis,prisma,docker,nginx,githubactions,git,linux&perline=9&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cpp,java,py,ts,js,bash,react,fastapi,nodejs,express,postgres,redis,prisma,docker,nginx,githubactions,git,linux&perline=9&theme=light" />
+    <img src="https://skillicons.dev/icons?i=cpp,java,py,ts,js,bash,react,fastapi,nodejs,express,postgres,redis,prisma,docker,nginx,githubactions,git,linux&perline=9&theme=dark" alt="Tech Stack" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQLAlchemy-161B22?style=flat-square&logo=sqlalchemy&logoColor=E63946" alt="SQLAlchemy" height="24" />
+  <img src="https://img.shields.io/badge/Alembic-161B22?style=flat-square&logo=python&logoColor=E6EDF3" alt="Alembic" height="24" />
+  <img src="https://img.shields.io/badge/pgvector-161B22?style=flat-square&logo=postgresql&logoColor=E6EDF3" alt="pgvector" height="24" />
+  <img src="https://img.shields.io/badge/BullMQ-161B22?style=flat-square&logo=redis&logoColor=E63946" alt="BullMQ" height="24" />
+  <img src="https://img.shields.io/badge/WebSockets-161B22?style=flat-square&logo=socketdotio&logoColor=E6EDF3" alt="WebSockets" height="24" />
+  <img src="https://img.shields.io/badge/Zustand-161B22?style=flat-square&logo=react&logoColor=E6EDF3" alt="Zustand" height="24" />
+  <img src="https://img.shields.io/badge/k6-161B22?style=flat-square&logo=k6&logoColor=E63946" alt="k6" height="24" />
+</p>
 
 #### `// RANKED`
 
@@ -88,4 +104,4 @@ Feed tracker unifying Reddit (`.rss`), Hacker News, and GitHub (`.atom`) via Bul
   <img src="./assets/divider-dark.svg" alt="" width="860" />
 </picture>
 
-<p align="center"><sub>// end of transmission · roll out.</sub></p>
+<p align="center"><sub>// end of transmission.</sub></p>
