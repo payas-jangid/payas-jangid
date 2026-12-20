@@ -53,11 +53,11 @@ jobs:
             fi
           }
 
-          fetch_svg "stats-dark.svg" "https://github-stats-extended.vercel.app/api?username=${GH_USER}&show_icons=true&include_all_commits=true&bg_color=0d1117&border_color=30363d&title_color=e6edf3&text_color=8b949e&icon_color=8b949e&ring_color=6e7681&t=${CACHE_BUST}"
-          fetch_svg "stats-light.svg" "https://github-stats-extended.vercel.app/api?username=${GH_USER}&show_icons=true&include_all_commits=true&bg_color=ffffff&border_color=d0d7de&title_color=1f2328&text_color=656d76&icon_color=656d76&ring_color=8c959f&t=${CACHE_BUST}"
+          fetch_svg "stats-dark.svg" "https://github-stats-extended.vercel.app/api?username=${GH_USER}&show_icons=true&include_all_commits=true&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e&icon_color=e63946&ring_color=e63946&t=${CACHE_BUST}"
+          fetch_svg "stats-light.svg" "https://github-stats-extended.vercel.app/api?username=${GH_USER}&show_icons=true&include_all_commits=true&bg_color=ffffff&border_color=d0d7de&title_color=1f2328&text_color=57606a&icon_color=c81e2b&ring_color=c81e2b&t=${CACHE_BUST}"
 
-          fetch_svg "streak-dark.svg" "https://streak-stats.demolab.com/?user=${GH_USER}&background=0d1117&border=30363d&stroke=21262d&ring=6e7681&fire=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=8b949e&sideLabels=8b949e&dates=6e7681&t=${CACHE_BUST}"
-          fetch_svg "streak-light.svg" "https://streak-stats.demolab.com/?user=${GH_USER}&background=ffffff&border=d0d7de&stroke=e5e7eb&ring=8c959f&fire=656d76&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=656d76&sideLabels=656d76&dates=8c959f&t=${CACHE_BUST}"
+          fetch_svg "streak-dark.svg" "https://streak-stats.demolab.com/?user=${GH_USER}&background=0d1117&border=30363d&stroke=21262d&ring=e63946&fire=e63946&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=e63946&sideLabels=8b949e&dates=6e7681&t=${CACHE_BUST}"
+          fetch_svg "streak-light.svg" "https://streak-stats.demolab.com/?user=${GH_USER}&background=ffffff&border=d0d7de&stroke=e5e7eb&ring=c81e2b&fire=c81e2b&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=c81e2b&sideLabels=57606a&dates=8c959f&t=${CACHE_BUST}"
 
       - name: Push generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
