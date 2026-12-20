@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="102" height="36" viewBox="0 0 102 36" fill="none" role="img" aria-label="Email">
-  <rect x="0.75" y="0.75" width="100.5" height="34.5" rx="9" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
-  <svg x="13" y="10" width="16" height="16" viewBox="0 0 24 24"><path fill="#34D399" d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
-  <text x="38" y="22.5" fill="#F1F5F9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Email</text>
-</svg>

@@ -1,105 +1,68 @@
-<div align="center">
-  <img src="./assets/hero.svg" alt="Payas Jangid — SWE Intern at Digit Micro India, BIT Mesra CSE '28" width="860" />
-</div>
+### Payas Jangid
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/payas-jangid-1b6a85167/">
-    <img src="./assets/socials/linkedin.svg" alt="LinkedIn" height="36" />
-  </a>
-  &nbsp;
-  <a href="https://leetcode.com/u/PAYAS_GOD/">
-    <img src="./assets/socials/leetcode.svg" alt="LeetCode" height="36" />
-  </a>
-  &nbsp;
-  <a href="https://codeforces.com/profile/CHARGINGCABY">
-    <img src="./assets/socials/codeforces.svg" alt="Codeforces" height="36" />
-  </a>
-  &nbsp;
-  <a href="https://www.codechef.com/users/pj_max">
-    <img src="./assets/socials/codechef.svg" alt="CodeChef" height="36" />
-  </a>
-  &nbsp;
-  <a href="mailto:btech10795.24@bitmesra.ac.in">
-    <img src="./assets/socials/email.svg" alt="Email" height="36" />
-  </a>
-</p>
+B.Tech CSE undergraduate at **BIT Mesra** (2024–2028) and **Software Engineer Intern** at Digit Micro India. I build backend systems, full-stack web apps, and solve algorithmic problems.
 
-<br />
+[LinkedIn](https://www.linkedin.com/in/payas-jangid-1b6a85167/) · [LeetCode](https://leetcode.com/u/PAYAS_GOD/) · [Codeforces](https://codeforces.com/profile/CHARGINGCABY) · [CodeChef](https://www.codechef.com/users/pj_max) · [Email](mailto:jangidpayas@gmail.com)
 
-<h3 align="center">Experience</h3>
+---
 
-<div align="center">
-  <img src="./assets/experience.svg" alt="Software Engineer Intern at Digit Micro India Private Limited" width="860" />
-</div>
+#### Experience
 
-<br />
+**Software Engineer Intern** · Digit Micro India Private Limited *(Remote · Oct 2026 – Present)*  
+`FastAPI` `PostgreSQL` `React` `TypeScript` `Redis` `SQLAlchemy` `Alembic` `Docker`
 
-<h3 align="center">Featured Engineering</h3>
+- Multi-tenant OPD records platform enforcing clinic isolation with JWT scoping, Postgres RLS, 4-tier RBAC, and Alembic migrations.
+- Async Redis worker (with local fallback) using Tesseract OCR and Claude heuristics to extract vitals, auto-match patient scans, and detect SHA-256/text duplicates.
+- Voice-to-Prescription dictation (Web Speech API to signed Rx), Pre-Visit Briefs flagging critical lab trends (e.g., HbA1c spikes), and natural-language clinical search.
+- DPDP compliance controls with a time-boxed consent ledger, soft-delete/restore archiving, immutable JSON-diff audit trail, and a Super Admin clinic console.
+- WhatsApp/SMS patient delivery (Meta Cloud API / Twilio with consent blocking), containerized with Docker, Nginx, and CI.
 
-<p align="center">
-  <a href="https://github.com/payas-jangid/cp-judge-engine">
-    <img src="./assets/project-cp-judge.svg" alt="CP Judge Engine" width="422" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/payas-jangid/Spoiled">
-    <img src="./assets/project-spoiled.svg" alt="Spoiled" width="422" />
-  </a>
-</p>
+---
 
-<br />
+#### Projects
 
-<h3 align="center">Tech Stack</h3>
+**[Spoiled](https://github.com/payas-jangid/Spoiled)** · [Live](https://spoiled-lake.vercel.app/)  
+`Python` `FastAPI` `PostgreSQL` `pgvector` `Redis` `React` `TypeScript` `WebSockets` `Docker`
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,py,ts,js,bash,react,fastapi,nodejs,express,postgres,redis,prisma,docker,nginx,githubactions,git,linux&perline=9&theme=dark" alt="Tech Stack Icons" />
-</p>
+Spoiler-safe companion for shows, movies, and books that locks vector and keyword search in SQL so future plots never leak. Indexes subtitles and notes via a Redis worker (SHA-256 dedup), streams cached SSE answers with episode citations, and ships a React/TypeScript UI with Redis Pub/Sub WebSocket watch rooms, a timeline character graph, gated trivia, and pgvector recommendations.  
+`0%` spoiler leakage · `96.9%` Recall@5 (50 eval queries) · `678 req/s` cached (`22.9ms` median, k6) · Vercel / Render / Neon
 
-<p align="center">
-  <img src="https://img.shields.io/badge/SQLAlchemy-1E293B?style=flat-square&logo=sqlalchemy&logoColor=F87171" alt="SQLAlchemy" height="26" />
-  <img src="https://img.shields.io/badge/Alembic-1E293B?style=flat-square&logo=python&logoColor=38BDF8" alt="Alembic" height="26" />
-  <img src="https://img.shields.io/badge/pgvector-1E293B?style=flat-square&logo=postgresql&logoColor=60A5FA" alt="pgvector" height="26" />
-  <img src="https://img.shields.io/badge/BullMQ-1E293B?style=flat-square&logo=redis&logoColor=F87171" alt="BullMQ" height="26" />
-  <img src="https://img.shields.io/badge/WebSockets-1E293B?style=flat-square&logo=socketdotio&logoColor=FFFFFF" alt="WebSockets" height="26" />
-  <img src="https://img.shields.io/badge/Zustand-1E293B?style=flat-square&logo=react&logoColor=FBBF24" alt="Zustand" height="26" />
-  <img src="https://img.shields.io/badge/k6-1E293B?style=flat-square&logo=k6&logoColor=A78BFA" alt="k6" height="26" />
-</p>
+**[lookOut](https://github.com/payas-jangid/lookOut)** · [Live](https://lookout-six-pi.vercel.app/)  
+`Node.js` `TypeScript` `Express.js` `PostgreSQL` `Prisma` `Redis` `BullMQ` `WebSockets` `React` `Docker`
 
-<br />
+Feed tracker unifying Reddit (`.rss`), Hacker News, and GitHub (`.atom`) with BullMQ pollers (`ETag`/`304` backoff), URL canonicalization, SHA-256, and Bloom filters. Groups cross-posted stories using MinHash/LSH, 64-bit SimHash, and Union-Find (`2,000 → 500` clusters at `601 docs/s`), and matches rules in linear time with Aho-Corasick (`500` rules over `1,000` docs in `10.5ms`), pushing live alerts over WebSockets via Redis Pub/Sub.  
+`1,204 req/s` local benchmark (`23.99ms` p95) · Lua sliding-window rate limits · Docker
 
-<h3 align="center">Competitive Programming &amp; Achievements</h3>
+---
 
-<div align="center">
-  <img src="./assets/achievements.svg" alt="Competitive Programming and Engineering Achievements" width="860" />
-</div>
+#### Technical Skills
 
-<br />
+- **Languages:** C++, Java, Python, JavaScript, TypeScript, SQL, Bash
+- **Frameworks:** React, FastAPI, Node.js, Express.js, SQLAlchemy, Alembic, Zustand
+- **Databases & Tools:** PostgreSQL (`pgvector`), Redis, BullMQ, Prisma, WebSockets, Docker, Nginx, GitHub Actions, k6, Git
 
-<p align="center">
-  <a href="https://leetcode.com/u/PAYAS_GOD/">
-    <img src="https://leetcard.jacoblin.cool/PAYAS_GOD?theme=dark&ext=contest" alt="LeetCode Stats — PAYAS_GOD" height="265" />
-  </a>
-  &nbsp;
-  <a href="https://codeforces.com/profile/CHARGINGCABY">
-    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=CHARGINGCABY&force_username=true&theme=github_dark&bg_color=0b0f19&border_color=1e293b" alt="Codeforces Stats — CHARGINGCABY" height="265" />
-  </a>
-</p>
+---
 
-<br />
+#### Achievements
 
-<h3 align="center">GitHub Analytics</h3>
+- **CodeChef:** 3-Star (`1611`) — Global Rank `258` in Starters 229 (Rated)
+- **LeetCode:** Knight (`1861`) — Rank `1825` out of `28,000+` in Weekly Contest 483
+- **Codeforces:** Pupil (`1337`) — Global Rank `1704` in Round 1097 (Div. 2)
+- **Flipkart GRiD 8.0:** Semi-finalist
+- **DSA:** Solved `1,000+` problems across multiple platforms
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/payas-jangid/payas-jangid/output/stats-dark.svg" alt="Payas Jangid GitHub Stats" height="175" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/payas-jangid/payas-jangid/output/top-langs-dark.svg" alt="Payas Jangid Top Languages" height="175" />
-</p>
+---
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/payas-jangid/payas-jangid/output/streak-dark.svg" alt="Payas Jangid GitHub Streak" height="175" />
-</p>
+#### Activity
 
-<br />
-
-<div align="center">
-  <img src="./assets/footer.svg" alt="Payas Jangid — SWE Intern at Digit Micro India, BIT Mesra CSE '28" width="860" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/payas-jangid/payas-jangid/output/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/payas-jangid/payas-jangid/output/stats-light.svg" />
+  <img src="https://raw.githubusercontent.com/payas-jangid/payas-jangid/output/stats-dark.svg" alt="GitHub Stats" height="155" />
+</picture>
+&nbsp;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/payas-jangid/payas-jangid/output/streak-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/payas-jangid/payas-jangid/output/streak-light.svg" />
+  <img src="https://raw.githubusercontent.com/payas-jangid/payas-jangid/output/streak-dark.svg" alt="GitHub Streak" height="155" />
+</picture>
